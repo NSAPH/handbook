@@ -24,20 +24,23 @@ Answer the questions in the decision tree below to find your outcome. The intake
 
 ## Data Import Steps
 
-**Step 1** Follow the decision tree above to determine which case applies to your dataset. If your data is restricted, do not continue until a member of the data team has granted permission to import it.
+**Step 1** Follow the decision tree above to find the outcome that applies to your dataset.
 
-**Step 2** If the decision tree indicates that you should create a [Harvard Dataverse](https://dataverse.harvard.edu) entry, create it in the NSAPH subcollection of the [CAFE Dataverse](https://dataverse.harvard.edu/dataverse/cafe) following the [CAFE data management guidelines](https://climate-cafe.github.io/intro.html). If your dataset is already under another collection, please let the data team know so the dataset is linked into the CAFE collection.
+**Step 2** If the decision tree indicates that you should create a [Harvard Dataverse](https://dataverse.harvard.edu) entry (or encourages you to and you choose to), create it in the NSAPH subcollection of the [CAFE Dataverse](https://dataverse.harvard.edu/dataverse/cafe) following the [CAFE data management guidelines](https://climate-cafe.github.io/intro.html). If it indicates that you should contribute to CAFE extracted datasets, create an entry in the [CAFE Extracted Data Contributions](https://dataverse.harvard.edu/dataverse.xhtml?alias=cafe-extracted-data) collection instead. Extracted datasets are reposted exactly as downloaded, with the source's creator as the author and you as the depositor.
 
-NOTE: If you reach a Harvard Dataverse deposit page in the intake form, the form will end there. Do not submit the form. create your Dataverse deposit, and once you have a DOI, fill out the intake form again, this time answering that your dataset is already in a public repository and providing the DOI. Similarly, if your data is restricted and you have not yet received permission from the data team, the form will end early; come back and complete it once permission is granted.
+If the decision tree keeps your data in your project folder, the intake form will ask for the folder's path under `research_projects/`. Before submitting the form, grant the Data Team write access to that directory, or ask the Data Team for help.
+
+NOTE: Submitting your Dataverse draft for publication gives you a DOI, which you enter in the intake form. The CAFE team then reviews the submission (typically 1–2 weeks). You don't need to wait for CAFE approval to complete the intake form, but you do need to submit the draft and obtain the DOI first.
 
 **Step 3** Using Globus, create a subfolder named with your username (for example, `jharvard`) within the `/import/` directory and transfer the data that needs to be imported into this folder. See the Globus user guide at ReD Sharepoint site > Documents > ReD-File Transfers with Globus.
 
 NOTE: If you are using Globus for the first time, please notify either [Shreya Nalluri](mailto:snalluri@hsph.harvard.edu) and/or [Mahima Kaur](mailto:mahimakaur@hsph.harvard.edu) with your Globus ID so you can be added to the NSAPH collection.
 
-**Step 4** Once the data transfer is complete, fill and submit the [data intake form](https://docs.google.com/forms/d/e/1FAIpQLScJ-hkr3GrqJVf-g8wN9veyvCTb_AWweDzteSGiXo2q29b39Q/viewform?usp=header) with the required metadata (including the DOI, if applicable) so the data team can proceed with the importation process.
+**Step 4** Once the data transfer is complete, fill out and submit the [data intake form](https://docs.google.com/forms/d/1nhPGPHGhIGpLLkZy4G9XXhurtzjaq4JzHwuPdm8sLAU/edit) so the data team can proceed with the importation process. Besides the decision tree questions, the form asks for your contact details, your PI, your institutional affiliation, and a link to your Basecamp project card; metadata describing the dataset (title, summary, DOI or N/A, spatial and temporal coverage and resolution, domain, keywords, an optional code repository, and the motivation, funding, and people involved); and the import path where you staged the data in Globus. If the decision tree keeps your data in your project folder, it also asks for the folder's path, confirmation that the Data Team has write access, and, if others can access the data with permission, how to request access.
 
 >**What Happens After Submission?**
 >The data team will:
 >* Review the Dataverse entry (if applicable) and associated metadata, and confirm that the dataset meets applicable data standards and Play-Doh requirements.
->* Move the data to its final location: the `data/play-doh/` directory, or your project directory for restricted data.
->* Add the dataset to the [Play-Doh catalog](https://docs.google.com/spreadsheets/d/1IPhl_-Zgn6EkWPpUkARkzNNW82RZDArxXJ98XPpm4JQ/edit?resourcekey=&gid=615500760#gid=615500760) with the appropriate visibility and update the data location in the intake form accordingly.
+>* Move the data to its final location: the `data/play-doh/` directory, or your project folder if the decision tree keeps the data there.
+>* Add the dataset to the [Play-Doh catalog](https://docs.google.com/spreadsheets/d/1IPhl_-Zgn6EkWPpUkARkzNNW82RZDArxXJ98XPpm4JQ/edit?resourcekey=&gid=615500760#gid=615500760) with the visibility set by your decision tree outcome and update the data location in the intake form accordingly.
+>* Get back to you with an update on the status of your import.
