@@ -1,22 +1,31 @@
 # Data Intake Form
 
-The `data/play-doh/` folder in the ReD lab share is an unstructured data repository housing datasets that do not conform to the [LEGO](lego_data_model.md) standards. This space primarily stores data that has been imported into ReD by NSAPH members. This page describes how to navigate the data intake form for importing data into ReD using the [data intake form](https://docs.google.com/forms/d/e/1FAIpQLScJ-hkr3GrqJVf-g8wN9veyvCTb_AWweDzteSGiXo2q29b39Q/viewform?usp=header). 
+The `data/play-doh/` folder in the lab share is an unstructured data repository housing datasets that do not conform to the [LEGO](lego_data_model.md) standards. This space primarily stores data that has been imported into NSAPH data folders by NSAPH members. This page describes how to fill out the [data intake form](https://docs.google.com/forms/d/1nhPGPHGhIGpLLkZy4G9XXhurtzjaq4JzHwuPdm8sLAU/edit) to import data into NSAPH data folders.
 
-> ⚠️ **All import requests must go through the [data intake form](https://docs.google.com/forms/d/e/1FAIpQLScJ-hkr3GrqJVf-g8wN9veyvCTb_AWweDzteSGiXo2q29b39Q/viewform?usp=header).**
+Data can only be imported into NSAPH data folders if it is documented with metadata and, with appropriate exceptions, shared with the NSAPH research community. This supports data security and the FAIR principles (Findable, Accessible, Interoperable, Reusable). Imported data is cataloged in the Play-Doh catalog and, when applicable, stored in `data/play-doh/`.
+
+> ⚠️ **All import requests must go through the [data intake form](https://docs.google.com/forms/d/1nhPGPHGhIGpLLkZy4G9XXhurtzjaq4JzHwuPdm8sLAU/edit).**
 >
 > If you need help filling it out, please reach out to a member of the Data Team via Basecamp.
+
+## Definitions
+
+* **Author:** the person or organization that created the dataset. If you have transformed another dataset in any way, you are considered the author of the derived dataset.
+* **Depositor:** the person requesting to import a dataset into NSAPH data folders.
+* **Data Team member:** a member of the NSAPH Data Team who helps the depositor get access to the data in NSAPH project folders.
+* **Publicly accessible:** the data, or the code and source data to produce it, is available on a publicly accessible website, regardless of whether it has a DOI.
 
 ## Filling out the Form
 ### Decision Tree
 
-Use the decision tree below to determine whether you need to create a Dataverse entry, where your data will be stored on ReD, and if/how the data will be shared with other NSAPH members
+Use the decision tree below to determine whether you need to create a Dataverse entry, where your data will be stored, and if/how the data will be shared with other NSAPH members
 
 ![Play-Doh data intake decision tree](imgs/playdoh_decision_tree.png)
 
 
 #### Examples
 
-The following examples reflect the kinds of datasets researchers commonly bring into ReD. Each one shows the path taken through the decision tree, what to do in the intake form, and where the data ends up.
+The following examples reflect the kinds of datasets researchers commonly bring into NSAPH data folders. Each one shows the path taken through the decision tree, what to do in the intake form, and where the data ends up.
 
 ````{admonition} Example 1: Riley creates a new Harvard Dataverse deposit
 :class: tip
@@ -89,5 +98,5 @@ NOTE: If you are using Globus for the first time, please notify either [Shreya N
 >**What Happens After Submission?**
 >The data team will:
 >* Review the Dataverse entry (if applicable) and associated metadata, and confirm that the dataset meets applicable data standards and Play-Doh requirements.
->* Move the data to its final location on ReD: the `data/play-doh/` directory, or your project directory for restricted data.
+>* Move the data to its final location: the `data/play-doh/` directory, or your project directory for restricted data.
 >* Add the dataset to the [Play-Doh catalog](https://docs.google.com/spreadsheets/d/1IPhl_-Zgn6EkWPpUkARkzNNW82RZDArxXJ98XPpm4JQ/edit?resourcekey=&gid=615500760#gid=615500760) with the appropriate visibility and update the data location in the intake form accordingly.
