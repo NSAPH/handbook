@@ -45,48 +45,50 @@ Answer the questions in the decision tree below to find your outcome. The [intak
 </style>
 <script>
 (function () {
-  // Pixel coordinates in the exported PNG (3690 x 2800). PNG pixel = Lucid canvas + (1050, 50).
-  var VIEW_W = 3690, VIEW_H = 2800;
+  // Pixel coordinates in the exported PNG (3690 x 2490). PNG pixel = Lucid canvas + (1050, 50);
+  // export crop box: x -1050, y -50, w 3690, h 2490 (the diagram's container).
+  var VIEW_W = 3690, VIEW_H = 2490;
   // Decision diamonds: bounding box [x, y, w, h]. Endpoint boxes: rect [x, y, w, h].
   var NODES = {
     Q1:       { shape: "diamond", box: [1660,   60, 770, 340] }, // Are you the author?
-    A1:       { shape: "diamond", box: [ 860,  800, 370, 430] }, // Author: publicly accessible?
-    A2:       { shape: "diamond", box: [  60, 1320, 370, 430] }, // Author: has a DOI?
-    AP:       { shape: "diamond", box: [ 860, 1320, 370, 430] }, // Author: willing to share?
-    N1:       { shape: "diamond", box: [2860,  800, 370, 430] }, // Non-author: publicly accessible?
-    N2:       { shape: "diamond", box: [1660, 1320, 370, 430] }, // Non-author: has a DOI?
-    NF:       { shape: "diamond", box: [2060, 1840, 370, 430] }, // Non-author: organization's public data source?
-    NP:       { shape: "diamond", box: [2860, 1840, 370, 430] }, // Non-author: author gave permission?
-    EDOI_A:   { shape: "rect", box: [  60, 2360, 370, 380] },    // Catalog the existing DOI (author)
-    ECAFE_A:  { shape: "rect", box: [ 460, 2360, 370, 380] },    // Create a Dataverse entry
-    ESHARE_A: { shape: "rect", box: [ 860, 2360, 370, 380] },    // Share if permission is granted (author)
-    EHOLD_A:  { shape: "rect", box: [1260, 2360, 370, 380] },    // Hold and potentially share later on
-    EDOI_N:   { shape: "rect", box: [1660, 2360, 370, 380] },    // Catalog the existing DOI (non-author)
-    EFED_N:   { shape: "rect", box: [2060, 2360, 370, 380] },    // Contribute to CAFE extracted datasets
-    ECAFE_N:  { shape: "rect", box: [2460, 2360, 370, 380] },    // Encourage creation of a Dataverse entry
-    ESHARE_N: { shape: "rect", box: [2860, 2360, 370, 380] },    // Share if permission is granted (non-author)
-    EHOLD_N:  { shape: "rect", box: [3260, 2360, 370, 380] }     // Hold until author permission
+    A1:       { shape: "diamond", box: [ 860,  490, 370, 430] }, // Author: publicly accessible?
+    A2:       { shape: "diamond", box: [  60, 1010, 370, 430] }, // Author: has a DOI?
+    AP:       { shape: "diamond", box: [ 860, 1010, 370, 430] }, // Author: willing to share?
+    N1:       { shape: "diamond", box: [2860,  490, 370, 430] }, // Non-author: publicly accessible?
+    N2:       { shape: "diamond", box: [1660, 1010, 370, 430] }, // Non-author: has a DOI?
+    NF:       { shape: "diamond", box: [2060, 1530, 370, 430] }, // Non-author: organization's public data source?
+    NP:       { shape: "diamond", box: [2860, 1530, 370, 430] }, // Non-author: author gave permission?
+    EDOI_A:   { shape: "rect", box: [  60, 2050, 370, 380] },    // Catalog the existing DOI (author)
+    ECAFE_A:  { shape: "rect", box: [ 460, 2050, 370, 380] },    // Create a Dataverse entry
+    ESHARE_A: { shape: "rect", box: [ 860, 2050, 370, 380] },    // Share if permission is granted (author)
+    EHOLD_A:  { shape: "rect", box: [1260, 2050, 370, 380] },    // Hold and potentially share later on
+    EDOI_N:   { shape: "rect", box: [1660, 2050, 370, 380] },    // Catalog the existing DOI (non-author)
+    EFED_N:   { shape: "rect", box: [2060, 2050, 370, 380] },    // Contribute to CAFE extracted datasets
+    ECAFE_N:  { shape: "rect", box: [2460, 2050, 370, 380] },    // Encourage creation of a Dataverse entry
+    ESHARE_N: { shape: "rect", box: [2860, 2050, 370, 380] },    // Share if permission is granted (non-author)
+    EHOLD_N:  { shape: "rect", box: [3260, 2050, 370, 380] }     // Hold until author permission
   };
-  // Connectors: polyline points; label = [text, position along the line (0-1)].
+  // Connectors: polyline points; label = [text, position along the line (0-1), optional dx, dy nudge
+  // in PNG pixels for labels that Lucid draws beside or above the line rather than on it].
   var EDGES = {
-    "Q1-yes":        { pts: [[1662,230],[1045,230],[1045,801]],             label: ["Yes", 0.5] },
-    "Q1-no":         { pts: [[2428,230],[3045,230],[3045,801]],             label: ["No", 0.5] },
-    "A1-yes":        { pts: [[861,1015],[245,1015],[245,1321]],             label: ["Yes", 0.5] },
-    "A1-no":         { pts: [[1045,1229],[1045,1321]],                      label: ["No", 0.5] },
-    "A2-yes":        { pts: [[245,1749],[245,2359]],                        label: ["Yes", 0.5] },
-    "A2-no":         { pts: [[429,1535],[861,1535]],                        label: ["No", 0.5] },
-    "AP-anyone":     { pts: [[983,1681],[983,2055],[645,2055],[645,2359]],  label: ["Yes, anyone can access it", 0.63] },
-    "AP-permission": { pts: [[1107,1681],[1107,2359]],                      label: ["Yes, if granted permission", 0.5] },
-    "AP-no":         { pts: [[1229,1535],[1445,1535],[1445,2359]],          label: ["No", 0.62] },
-    "N1-yes":        { pts: [[2861,1015],[1845,1015],[1845,1321]],          label: ["Yes", 0.5] },
-    "N1-no":         { pts: [[3045,1229],[3045,1841]],                      label: ["No", 0.5] },
-    "N2-yes":        { pts: [[1845,1749],[1845,2359]],                      label: ["Yes", 0.5] },
-    "N2-no":         { pts: [[2029,1535],[2245,1535],[2245,1841]],          label: ["No", 0.89] },
-    "NF-yes":        { pts: [[2245,2269],[2245,2359]],                      label: ["Yes", 0.5] },
-    "NF-no":         { pts: [[2429,2055],[2861,2055]],                      label: ["No", 0.5] },
-    "NP-anyone":     { pts: [[2951,2162],[2645,2162],[2645,2359]],          label: ["Yes, anyone can access it", 0.71] },
-    "NP-permission": { pts: [[3045,2269],[3045,2359]],                      label: ["Yes, if granted permission", 0.5] },
-    "NP-no":         { pts: [[3229,2055],[3445,2055],[3445,2359]],          label: ["No", 0.7] }
+    "Q1-yes":        { pts: [[1662,230],[1045,230],[1045,491]],             label: ["Yes", 0.33] },
+    "Q1-no":         { pts: [[2428,230],[3045,230],[3045,491]],             label: ["No", 0.42, 17, -20] },
+    "A1-yes":        { pts: [[861,705],[245,705],[245,1011]],               label: ["Yes", 0.5, -21, -21] },
+    "A1-no":         { pts: [[1045,919],[1045,1011]],                       label: ["No", 0.5] },
+    "A2-yes":        { pts: [[245,1439],[245,2049]],                        label: ["Yes", 0.5] },
+    "A2-no":         { pts: [[429,1225],[861,1225]],                        label: ["No", 0.5] },
+    "AP-anyone":     { pts: [[983,1371],[983,1745],[645,1745],[645,2049]],  label: ["Yes, anyone can access it", 0.83] },
+    "AP-permission": { pts: [[1107,1371],[1107,2049]],                      label: ["Yes, if granted permission", 0.75] },
+    "AP-no":         { pts: [[1229,1225],[1445,1225],[1445,2049]],          label: ["No", 0.84] },
+    "N1-yes":        { pts: [[2861,705],[1845,705],[1845,1011]],            label: ["Yes", 0.39, -19, -21] },
+    "N1-no":         { pts: [[3045,919],[3045,1531]],                       label: ["No", 0.5] },
+    "N2-yes":        { pts: [[1845,1439],[1845,2049]],                      label: ["Yes", 0.5] },
+    "N2-no":         { pts: [[2029,1225],[2245,1225],[2245,1531]],          label: ["No", 0.69, 26, -11] },
+    "NF-yes":        { pts: [[2245,1959],[2245,2049]],                      label: ["Yes", 0.5, -32, 0] },
+    "NF-no":         { pts: [[2429,1745],[2861,1745]],                      label: ["No", 0.5, 0, -21] },
+    "NP-anyone":     { pts: [[2951,1853],[2645,1853],[2645,2049]],          label: ["Yes, anyone can access it", 0.89] },
+    "NP-permission": { pts: [[3045,1959],[3045,2049]],                      label: ["Yes, if granted permission", 0.5] },
+    "NP-no":         { pts: [[3229,1745],[3445,1745],[3445,2049]],          label: ["No", 0.86] }
   };
   // Each example lists the node and edge ids on its path, in order.
   var EXAMPLES = {
@@ -133,7 +135,8 @@ Answer the questions in the decision tree below to find your outcome. The [intak
   function drawEdge(g, e) {
     g.appendChild(el("polyline", { "class": "pdt-edge", points: e.pts.join(" ") }));
     if (e.label) {
-      var p = pointAt(e.pts, e.label[1]), w = e.label[0].length * 9 + 24, h = 34;
+      var p = pointAt(e.pts, e.label[1]), w = e.label[0].length * 13 + 24, h = 46;
+      p[0] += e.label[2] || 0; p[1] += e.label[3] || 0;
       g.appendChild(el("rect", { "class": "pdt-label", x: p[0] - w / 2, y: p[1] - h / 2, width: w, height: h, rx: 8 }));
     }
   }
@@ -239,12 +242,12 @@ Answer the questions in the decision tree below to find your outcome. The [intak
 <!-- Example summaries: hidden on the web page and shown in the panel under the decision tree buttons when an example is clicked. Each title must start with "Example N:" to match its button. -->
 `````{container} pdt-examples
 
-````{admonition} Example 1: A derived dataset on residential air conditioning prevalence
+````{admonition} Example 1: Residential air conditioning prevalence aggregated to ZCTAs
 :class: tip dropdown
-A researcher derived a residential air conditioning prevalence dataset from a public dataset. The code and source data used to produce it are public, but the derived dataset does not have a DOI yet. The researcher is happy for anyone to use it.
+A researcher aggregated a public residential air conditioning prevalence dataset to the ZIP Code Tabulation Area (ZCTA) level. The code and source data used to produce the ZCTA-level dataset are public, but the derived dataset does not have a DOI yet. The researcher is happy for anyone to use it.
 
 ```text
-Are you the author? → Yes (they derived the dataset)
+Are you the author? → Yes (the ZCTA aggregation makes them the author of the derived dataset)
 Is the data publicly accessible? → Yes (the code and source data are public)
 Does it have a DOI? → No
 Are you willing to share it with the group? → Yes, anyone
