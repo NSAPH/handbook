@@ -308,22 +308,13 @@ Has the author given permission to share it with the group? → No
 
 ## Data Import Steps
 
-**Step 1** Follow the decision tree above to find the outcome that applies to your dataset.
-
-**Step 2** If the decision tree indicates that you should create a [Harvard Dataverse](https://dataverse.harvard.edu) entry (or encourages you to and you choose to), create it in the NSAPH subcollection of the [CAFE Dataverse](https://dataverse.harvard.edu/dataverse/cafe) following the [CAFE data management guidelines](https://climate-cafe.github.io/intro.html). If it indicates that you should contribute to CAFE extracted datasets, create an entry in the [CAFE Extracted Data Contributions](https://dataverse.harvard.edu/dataverse.xhtml?alias=cafe-extracted-data) collection instead. Extracted datasets are reposted exactly as downloaded, with the source's creator as the author and you as the depositor.
-
-If the decision tree keeps your data in your project folder, the [intake form](https://docs.google.com/forms/d/e/1FAIpQLSc7ywmn5M91LUFjvrm5YLAgcZYaInl54YjW5rJ_T6MIvXKmuw/viewform?usp=header) will ask for the folder's path under `research_projects/`. Before submitting the form, grant the Data Team write access to that directory, or ask the Data Team for help.
-
-NOTE: Submitting your Dataverse draft for publication gives you a DOI, which you enter in the [intake form](https://docs.google.com/forms/d/e/1FAIpQLSc7ywmn5M91LUFjvrm5YLAgcZYaInl54YjW5rJ_T6MIvXKmuw/viewform?usp=header). The CAFE team then reviews the submission (typically 1–2 weeks). You don't need to wait for CAFE approval to complete the intake form, but you do need to submit the draft and obtain the DOI first.
-
-**Step 3** Using Globus, create a subfolder named with your username (for example, `jharvard`) within the `/import/` directory and transfer the data that needs to be imported into this folder. See the Globus user guide at ReD Sharepoint site > Documents > ReD-File Transfers with Globus.
+**Step 1** Using Globus, create a subfolder named with your username (for example, `jharvard`) within the `/import/` directory and transfer the data that needs to be imported into this folder. See the Globus user guide at ReD Sharepoint site > Documents > ReD-File Transfers with Globus.
 
 NOTE: If you are using Globus for the first time, please notify either [Shreya Nalluri](mailto:snalluri@hsph.harvard.edu) and/or [Mahima Kaur](mailto:mahimakaur@hsph.harvard.edu) with your Globus ID so you can be added to the NSAPH collection.
 
-**Step 4** Once the data transfer is complete, fill out and submit the [data intake form](https://docs.google.com/forms/d/e/1FAIpQLSc7ywmn5M91LUFjvrm5YLAgcZYaInl54YjW5rJ_T6MIvXKmuw/viewform?usp=header) so the data team can proceed with the importation process. Besides the decision tree questions, the form asks for your contact details, your PI, your institutional affiliation, and a link to your Basecamp project card; metadata describing the dataset (title, summary, DOI or N/A, spatial and temporal coverage and resolution, domain, keywords, an optional code repository, and the motivation, funding, and people involved); and the import path where you staged the data in Globus. If the decision tree keeps your data in your project folder, it also asks for the folder's path, confirmation that the Data Team has write access, and, if others can access the data with permission, how to request access.
-
+**Step 2** Once the data transfer is complete, fill out and submit the [data intake form](https://docs.google.com/forms/d/e/1FAIpQLSc7ywmn5M91LUFjvrm5YLAgcZYaInl54YjW5rJ_T6MIvXKmuw/viewform?usp=header) so the data team can proceed with the importation process. The form will guide you through answering the questions displayed in the decision tree. Reach out to a member of the Data Team if you need assistance. 
 >**What Happens After Submission?**
->The data team will:
+>The Data Team will:
 >* Review the Dataverse entry (if applicable) and associated metadata, and confirm that the dataset meets applicable data standards and Play-Doh requirements.
 >* Move the data to its final location: the `data/play-doh/` directory, or your project folder 
 >* Add the dataset to the [Play-Doh catalog](https://docs.google.com/spreadsheets/d/1oqenZn1rTQuTT0VJH2w42Yl2uqTDrYAzQ8troZiwJtY/edit?resourcekey=&gid=900759450#gid=900759450) and manage metadata visibility
