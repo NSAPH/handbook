@@ -12,7 +12,7 @@ Data can only be imported into NSAPH data folders if it is documented with metad
 
 * **Author:** the person or organization that created the dataset. If you have transformed another dataset in any way, you are considered the author of the derived dataset.
 * **Depositor:** the person requesting to import a dataset into NSAPH data folders.
-* **Data Team member:** a member of the NSAPH Data Team who helps the depositor get access to the data in NSAPH project folders.
+* **Data Team member:** a member of the NSAPH Data Team who helps the depositor import their data into NSAPH folders.
 * **Publicly accessible:** the data, or the code and source data to produce it, is available on a publicly accessible website, regardless of whether it has a DOI.
 
 ## Filling out the Form
@@ -245,7 +245,7 @@ A researcher aggregated a public residential air conditioning prevalence dataset
 Are you the author? → Yes (the ZCTA aggregation makes them the author of the derived dataset)
 Is the data publicly accessible? → Yes (the code and source data are public)
 Does it have a DOI? → No
-Are you willing to share it with the group? → Yes, anyone
+Are you willing to share it with the group? → Yes, anyone can access it
 ```
 
 **Outcome: Create a Dataverse entry.** The researcher creates an entry in the NSAPH subcollection of the CAFE Dataverse, submits the draft to get a DOI, and enters the DOI in the intake form. The data is stored in `data/play-doh/`, and its metadata and location are visible to the group in the Play-Doh catalog.
@@ -258,10 +258,10 @@ A researcher wants to import a dataset they did not create. It is covered by a d
 ```text
 Are you the author? → No
 Is the data publicly accessible? → No (it is under a DUA)
-Has the author given permission to share it? → Yes, with permission
+Has the author given permission to share it with the group? → Yes, if granted permission
 ```
 
-**Outcome: Share if permission is granted.** The data stays in the researcher's project folder. In the intake form, the researcher gives the folder's path under `research_projects/`, confirms that the Data Team has write access to it, and describes how others can request access. The dataset's basic metadata is visible to the group in the Play-Doh catalog, but its location is kept private and shared with each person once their permission is granted.
+**Outcome: Share if permission is granted.** The Data Team moves the data from `/import/` into the researcher's project folder. In the intake form, the researcher gives the folder's path under `research_projects/`, confirms that the Data Team has write access to it, and describes how others can request access. The dataset's basic metadata is visible to the group in the Play-Doh catalog, but its location is kept private and shared with each person once their permission is granted.
 ````
 
 ````{admonition} Example 3: A wildfire PM2.5 dataset the author will share with the group, but not on Harvard Dataverse
@@ -289,7 +289,7 @@ Is the data publicly accessible? → No
 Are you willing to share it with the group? → No
 ```
 
-**Outcome: Hold and potentially share later on.** The data stays in the researcher's project folder. In the intake form, the researcher gives the folder's path under `research_projects/` and confirms that the Data Team has write access to it. The dataset is not visible to the group in the Play-Doh catalog. If the researcher later decides to share it, they create a Dataverse entry and contact the Data Team to move the data into `data/play-doh/`.
+**Outcome: Hold and potentially share later on.** The Data Team moves the data from `/import/` into the researcher's project folder. In the intake form, the researcher gives the folder's path under `research_projects/` and confirms that the Data Team has write access to it. The dataset is not visible to the group in the Play-Doh catalog. If the researcher later decides to share it, they create a Dataverse entry and contact the Data Team to move the data into `data/play-doh/`.
 ````
 
 ````{admonition} Example 5: Unpublished PM2.5 component data for updated years
@@ -302,7 +302,7 @@ Is the data publicly accessible? → No
 Has the author given permission to share it with the group? → No
 ```
 
-**Outcome: Hold until author permission.** The data stays in the researcher's project folder. In the intake form, the researcher gives the folder's path under `research_projects/` and confirms that the Data Team has write access to it. The dataset is not visible to the group in the Play-Doh catalog. Once the collaborator agrees to share it, the researcher creates a Dataverse entry and contacts the Data Team to move the data into `data/play-doh/`.
+**Outcome: Hold until author permission.** The Data Team moves the data from `/import/` into the researcher's project folder. In the intake form, the researcher gives the folder's path under `research_projects/` and confirms that the Data Team has write access to it. The dataset is not visible to the group in the Play-Doh catalog. Once the collaborator agrees to share it, the researcher creates a Dataverse entry and contacts the Data Team to move the data into `data/play-doh/`.
 ````
 `````
 
@@ -312,10 +312,10 @@ Has the author given permission to share it with the group? → No
 
 NOTE: If you are using Globus for the first time, please notify either [Shreya Nalluri](mailto:snalluri@hsph.harvard.edu) and/or [Mahima Kaur](mailto:mahimakaur@hsph.harvard.edu) with your Globus ID so you can be added to the NSAPH collection.
 
-**Step 2** Once the data transfer is complete, fill out and submit the [data intake form](https://docs.google.com/forms/d/e/1FAIpQLSc7ywmn5M91LUFjvrm5YLAgcZYaInl54YjW5rJ_T6MIvXKmuw/viewform?usp=header) so the data team can proceed with the importation process. The form will guide you through answering the questions displayed in the decision tree. Reach out to a member of the Data Team if you need assistance. 
+**Step 2** Once the data transfer is complete, fill out and submit the [data intake form](https://docs.google.com/forms/d/e/1FAIpQLSc7ywmn5M91LUFjvrm5YLAgcZYaInl54YjW5rJ_T6MIvXKmuw/viewform?usp=header) so the Data Team can proceed with the import process. The form will guide you through answering the questions displayed in the decision tree. Reach out to a member of the Data Team if you need assistance. 
 >**What Happens After Submission?**
 >The Data Team will:
 >* Review the Dataverse entry (if applicable) and associated metadata, and confirm that the dataset meets applicable data standards and Play-Doh requirements.
->* Move the data to its final location: the `data/play-doh/` directory, or your project folder 
->* Add the dataset to the [Play-Doh catalog](https://docs.google.com/spreadsheets/d/1oqenZn1rTQuTT0VJH2w42Yl2uqTDrYAzQ8troZiwJtY/edit?resourcekey=&gid=900759450#gid=900759450) and manage metadata visibility
+>* Move the data to its final location: the `data/play-doh/` directory or your project folder.
+>* Add the dataset to the [Play-Doh catalog](https://docs.google.com/spreadsheets/d/1oqenZn1rTQuTT0VJH2w42Yl2uqTDrYAzQ8troZiwJtY/edit?resourcekey=&gid=900759450#gid=900759450) and manage metadata visibility.
 >* Get back to you with an update on the status of your import.
