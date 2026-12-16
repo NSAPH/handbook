@@ -2,7 +2,7 @@
 
 The `data/play-doh/` folder in the lab share is an unstructured data repository housing datasets that do not conform to the [LEGO](lego_data_model.md) standards. This space primarily stores data that has been imported into NSAPH data folders by NSAPH members. This page describes how to fill out the [data intake form](https://docs.google.com/forms/d/e/1FAIpQLSc7ywmn5M91LUFjvrm5YLAgcZYaInl54YjW5rJ_T6MIvXKmuw/viewform?usp=header) to import data into NSAPH data folders.
 
-Data can only be imported into NSAPH data folders if it is documented with metadata and, with appropriate exceptions, shared with the NSAPH research community. This supports data security and the FAIR principles (Findable, Accessible, Interoperable, Reusable). Imported data is cataloged in the Play-Doh catalog and, when applicable, stored in `data/play-doh/`.
+Data can only be imported into NSAPH data folders if it is documented with metadata. The NSAPH researcher community will, in most cases, have shared access to such datasets (exceptions will be approved on a case-by-case basis). This supports data security and the FAIR principles (Findable, Accessible, Interoperable, Reusable). Imported data is cataloged in the Play-Doh catalog and, when applicable, stored in `data/play-doh/`.
 
 > ⚠️ **All import requests must go through the [data intake form](https://docs.google.com/forms/d/e/1FAIpQLSc7ywmn5M91LUFjvrm5YLAgcZYaInl54YjW5rJ_T6MIvXKmuw/viewform?usp=header).**
 >
@@ -258,10 +258,10 @@ A researcher wants to import a dataset they did not create. It is covered by a d
 ```text
 Are you the author? → No
 Is the data publicly accessible? → No (it is under a DUA)
-Has the author given permission to share it with the group? → Yes, if granted permission
+Has the author given permission to share it with the group? → Yes, if granted permission (by request only)
 ```
 
-**Outcome: Share if permission is granted.** The Data Team moves the data from `/import/` into the researcher's project folder. In the intake form, the researcher gives the folder's path under `research_projects/`, confirms that the Data Team has write access to it, and describes how others can request access. The dataset's basic metadata is visible to the group in the Play-Doh catalog, but its location is kept private and shared with each person once their permission is granted.
+**Outcome: Share if permission is granted.** The Data Team moves the data from `/import/` into the researcher's project folder. In the intake form, the researcher gives the folder's path under `research_projects/`, confirms that the Data Team has write access to it (so the Data Team can move the data there), and describes how others can request access. The dataset's basic metadata is visible to the group in the Play-Doh catalog, but the folder location is not shown there; it is shared with each person once their permission is granted.
 ````
 
 ````{admonition} Example 3: A wildfire PM2.5 dataset the author will share with the group, but not on Harvard Dataverse
