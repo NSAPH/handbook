@@ -1,13 +1,12 @@
 
-
 <!DOCTYPE html>
 
 
-<html lang="en" data-content_root="" >
+<html lang="en" data-content_root="./" >
 
   <head>
     <meta charset="utf-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" /><meta name="generator" content="Docutils 0.18.1: http://docutils.sourceforge.net/" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" /><meta name="viewport" content="width=device-width, initial-scale=1" />
 
     <title>MCBS &#8212; NSAPH Handbook</title>
   
@@ -15,93 +14,84 @@
   
   <script data-cfasync="false">
     document.documentElement.dataset.mode = localStorage.getItem("mode") || "";
-    document.documentElement.dataset.theme = localStorage.getItem("theme") || "light";
+    document.documentElement.dataset.theme = localStorage.getItem("theme") || "";
   </script>
+  <!--
+    this give us a css class that will be invisible only if js is disabled
+  -->
+  <noscript>
+    <style>
+      .pst-js-only { display: none !important; }
+
+    </style>
+  </noscript>
   
   <!-- Loaded before other Sphinx assets -->
-  <link href="_static/styles/theme.css?digest=5b4479735964841361fd" rel="stylesheet" />
-<link href="_static/styles/bootstrap.css?digest=5b4479735964841361fd" rel="stylesheet" />
-<link href="_static/styles/pydata-sphinx-theme.css?digest=5b4479735964841361fd" rel="stylesheet" />
+  <link href="_static/styles/theme.css?digest=55c26ed414f5f8a31ebb" rel="stylesheet" />
+<link href="_static/styles/pydata-sphinx-theme.css?digest=55c26ed414f5f8a31ebb" rel="stylesheet" />
 
+    <link rel="stylesheet" type="text/css" href="_static/pygments.css?v=03e43079" />
+    <link rel="stylesheet" type="text/css" href="_static/styles/sphinx-book-theme.css?v=3c74b3bc" />
+    <link rel="stylesheet" type="text/css" href="_static/togglebutton.css?v=9c3e77be" />
+    <link rel="stylesheet" type="text/css" href="_static/copybutton.css?v=76b2166b" />
+    <link rel="stylesheet" type="text/css" href="_static/mystnb.11b39860a7a0cbfd473a3ad8a317855267ff0bd372690045ca344a6b62be495e.css" />
+    <link rel="stylesheet" type="text/css" href="_static/sphinx-thebe.css?v=4fa983c6" />
+    <link rel="stylesheet" type="text/css" href="_static/sphinx-design.min.css?v=6a604523" />
   
-  <link href="_static/vendor/fontawesome/6.1.2/css/all.min.css?digest=5b4479735964841361fd" rel="stylesheet" />
-  <link rel="preload" as="font" type="font/woff2" crossorigin href="_static/vendor/fontawesome/6.1.2/webfonts/fa-solid-900.woff2" />
-<link rel="preload" as="font" type="font/woff2" crossorigin href="_static/vendor/fontawesome/6.1.2/webfonts/fa-brands-400.woff2" />
-<link rel="preload" as="font" type="font/woff2" crossorigin href="_static/vendor/fontawesome/6.1.2/webfonts/fa-regular-400.woff2" />
-
-    <link rel="stylesheet" type="text/css" href="_static/pygments.css" />
-    <link rel="stylesheet" href="_static/styles/sphinx-book-theme.css?digest=14f4ca6b54d191a8c7657f6c759bf11a5fb86285" type="text/css" />
-    <link rel="stylesheet" type="text/css" href="_static/togglebutton.css" />
-    <link rel="stylesheet" type="text/css" href="_static/copybutton.css" />
-    <link rel="stylesheet" type="text/css" href="_static/mystnb.4510f1fc1dee50b3e5859aac5469c37c29e427902b24a333a5f9fcb2f0b3ac41.css" />
-    <link rel="stylesheet" type="text/css" href="_static/sphinx-thebe.css" />
-    <link rel="stylesheet" type="text/css" href="_static/design-style.4045f2051d55cab465a707391d5b2007.min.css" />
-  
+  <!-- So that users can add custom icons -->
+  <script defer src="_static/scripts/fontawesome.js?digest=55c26ed414f5f8a31ebb"></script>
   <!-- Pre-loaded scripts that we'll load fully later -->
-  <link rel="preload" as="script" href="_static/scripts/bootstrap.js?digest=5b4479735964841361fd" />
-<link rel="preload" as="script" href="_static/scripts/pydata-sphinx-theme.js?digest=5b4479735964841361fd" />
-  <script src="_static/vendor/fontawesome/6.1.2/js/all.min.js?digest=5b4479735964841361fd"></script>
+  <link rel="preload" as="script" href="_static/scripts/bootstrap.js?digest=55c26ed414f5f8a31ebb" />
+<link rel="preload" as="script" href="_static/scripts/pydata-sphinx-theme.js?digest=55c26ed414f5f8a31ebb" />
 
-    <script data-url_root="./" id="documentation_options" src="_static/documentation_options.js"></script>
-    <script src="_static/jquery.js"></script>
-    <script src="_static/underscore.js"></script>
-    <script src="_static/_sphinx_javascript_frameworks_compat.js"></script>
-    <script src="_static/doctools.js"></script>
-    <script src="_static/clipboard.min.js"></script>
-    <script src="_static/copybutton.js"></script>
-    <script src="_static/scripts/sphinx-book-theme.js?digest=5a5c038af52cf7bc1a1ec88eea08e6366ee68824"></script>
+    <script src="_static/documentation_options.js?v=9eb32ce0"></script>
+    <script src="_static/doctools.js?v=9a2dae69"></script>
+    <script src="_static/sphinx_highlight.js?v=dc90522c"></script>
+    <script src="_static/clipboard.min.js?v=a7894cd8"></script>
+    <script src="_static/copybutton.js?v=f281be69"></script>
+    <script src="_static/scripts/sphinx-book-theme.js?v=fab101a9"></script>
     <script>let toggleHintShow = 'Click to show';</script>
     <script>let toggleHintHide = 'Click to hide';</script>
     <script>let toggleOpenOnPrint = 'true';</script>
-    <script src="_static/togglebutton.js"></script>
+    <script src="_static/togglebutton.js?v=b8b12719"></script>
     <script>var togglebuttonSelector = '.toggle, .admonition.dropdown';</script>
-    <script src="_static/design-tabs.js"></script>
-    <script>const THEBE_JS_URL = "https://unpkg.com/thebe@0.8.2/lib/index.js"
-const thebe_selector = ".thebe,.cell"
-const thebe_selector_input = "pre"
-const thebe_selector_output = ".output, .cell_output"
-</script>
-    <script async="async" src="_static/sphinx-thebe.js"></script>
+    <script data-sd-tabs-storage-prefix="sphinx-design-tab-id-" src="_static/design-tabs.js?v=fcb327ea"></script>
+    <script>const THEBE_JS_URL = "https://unpkg.com/thebe@0.8.2/lib/index.js"; const thebe_selector = ".thebe,.cell"; const thebe_selector_input = "pre"; const thebe_selector_output = ".output, .cell_output"</script>
+    <script async="async" src="_static/sphinx-thebe.js?v=c100c467"></script>
+    <script>var togglebuttonSelector = '.toggle, .admonition.dropdown';</script>
+    <script>const THEBE_JS_URL = "https://unpkg.com/thebe@0.8.2/lib/index.js"; const thebe_selector = ".thebe,.cell"; const thebe_selector_input = "pre"; const thebe_selector_output = ".output, .cell_output"</script>
     <script>DOCUMENTATION_OPTIONS.pagename = 'mcbs';</script>
+    <script>DOCUMENTATION_OPTIONS.search_as_you_type = false;</script>
     <link rel="index" title="Index" href="genindex.html" />
     <link rel="search" title="Search" href="search.html" />
     <link rel="next" title="Data Sharing using Harvard Dataverse" href="dataverse.html" />
     <link rel="prev" title="MedPAR Outcome Datasets Overview" href="medpar_outcomes.html" />
   <meta name="viewport" content="width=device-width, initial-scale=1"/>
   <meta name="docsearch:language" content="en"/>
+  <meta name="docsearch:version" content="" />
+  
+    
+    <script src="_static/searchtools.js"></script>
+    <script src="_static/language_data.js"></script>
+    <script src="searchindex.js"></script>
+  
   </head>
+  <body data-default-mode="">
   
   
-  <body data-bs-spy="scroll" data-bs-target=".bd-toc-nav" data-offset="180" data-bs-root-margin="0px 0px -60%" data-default-mode="">
+  <div id="pst-skip-link" class="skip-link d-print-none"><a href="#main-content">Skip to main content</a></div>
 
-  
-  
-  <a class="skip-link" href="#main-content">Skip to main content</a>
   
   <div id="pst-scroll-pixel-helper"></div>
-
   
   <button type="button" class="btn rounded-pill" id="pst-back-to-top">
-    <i class="fa-solid fa-arrow-up"></i>
-    Back to top
-  </button>
-
+    <i class="fa-solid fa-arrow-up"></i>Back to top</button>
   
-  <input type="checkbox"
-          class="sidebar-toggle"
-          name="__primary"
-          id="__primary"/>
-  <label class="overlay overlay-primary" for="__primary"></label>
   
-  <input type="checkbox"
-          class="sidebar-toggle"
-          name="__secondary"
-          id="__secondary"/>
-  <label class="overlay overlay-secondary" for="__secondary"></label>
   
-  <div class="search-button__wrapper">
-    <div class="search-button__overlay"></div>
-    <div class="search-button__search-container">
+  
+  <dialog id="pst-search-dialog">
+    
 <form class="bd-search d-flex align-items-center"
       action="search.html"
       method="get">
@@ -109,7 +99,6 @@ const thebe_selector_output = ".output, .cell_output"
   <input type="search"
          class="form-control"
          name="q"
-         id="search-input"
          placeholder="Search this book..."
          aria-label="Search this book..."
          autocomplete="off"
@@ -117,16 +106,69 @@ const thebe_selector_output = ".output, .cell_output"
          autocapitalize="off"
          spellcheck="false"/>
   <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd>K</kbd></span>
-</form></div>
+</form>
+  </dialog>
+
+  <div class="pst-async-banner-revealer d-none">
+  <aside id="bd-header-version-warning" class="d-none d-print-none" aria-label="Version warning"></aside>
+</div>
+
+  
+    <header id="pst-header" class="bd-header navbar navbar-expand-lg bd-navbar d-print-none">
+<div class="bd-header__inner bd-page-width">
+  <button class="pst-navbar-icon sidebar-toggle primary-toggle" aria-label="Site navigation">
+    <span class="fa-solid fa-bars"></span>
+  </button>
+  
+  
+  <div class="col-lg-9 navbar-header-items">
+    
+    
+    <div class="navbar-header-items__end">
+      
+        <div class="navbar-item navbar-persistent--container">
+          
+
+<button class="btn search-button-field search-button__button pst-js-only" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
+ <i class="fa-solid fa-magnifying-glass"></i>
+ <span class="search-button__default-text">Search</span>
+ <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
+</button>
+        </div>
+      
+      
+    </div>
+    
   </div>
   
-    <nav class="bd-header navbar navbar-expand-lg bd-navbar">
-    </nav>
   
+    <div class="navbar-persistent--mobile">
+
+<button class="btn search-button-field search-button__button pst-js-only" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
+ <i class="fa-solid fa-magnifying-glass"></i>
+ <span class="search-button__default-text">Search</span>
+ <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
+</button>
+    </div>
+  
+
+  
+    <button class="pst-navbar-icon sidebar-toggle secondary-toggle" aria-label="On this page">
+      <span class="fa-solid fa-outdent"></span>
+    </button>
+  
+</div>
+
+    </header>
+  
+
   <div class="bd-container">
     <div class="bd-container__inner bd-page-width">
       
-      <div class="bd-sidebar-primary bd-sidebar">
+      
+      
+      <dialog id="pst-primary-sidebar-modal"></dialog>
+      <div id="pst-primary-sidebar" class="bd-sidebar-primary bd-sidebar">
         
 
   
@@ -141,6 +183,8 @@ const thebe_selector_output = ".output, .cell_output"
         <div class="sidebar-primary-item">
 
   
+    
+  
 
 <a class="navbar-brand logo" href="intro.html">
   
@@ -154,11 +198,18 @@ const thebe_selector_output = ".output, .cell_output"
     
     
     <img src="_static/NSAPH_logo.png" class="logo__image only-light" alt="NSAPH Handbook - Home"/>
-    <script>document.write(`<img src="_static/NSAPH_logo.png" class="logo__image only-dark" alt="NSAPH Handbook - Home"/>`);</script>
+    <img src="_static/NSAPH_logo.png" class="logo__image only-dark pst-js-only" alt="NSAPH Handbook - Home"/>
   
   
 </a></div>
-        <div class="sidebar-primary-item"><nav class="bd-links" id="bd-docs-nav" aria-label="Main">
+        <div class="sidebar-primary-item">
+
+<button class="btn search-button-field search-button__button pst-js-only" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
+ <i class="fa-solid fa-magnifying-glass"></i>
+ <span class="search-button__default-text">Search</span>
+ <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
+</button></div>
+        <div class="sidebar-primary-item"><nav class="bd-links bd-docs-nav" aria-label="Main">
     <div class="bd-toc-item navbar-nav active">
         
         <ul class="nav bd-sidenav bd-sidenav__home-link">
@@ -193,6 +244,7 @@ const thebe_selector_output = ".output, .cell_output"
 
 <li class="toctree-l1"><a class="reference external" href="https://docs.google.com/document/d/1Nu6YG0NTazTW-jgWZgIlszdL1BUbPNCs5wXrPfK5XjM/edit?usp=sharing">Data Mangement Plan Template</a></li>
 <li class="toctree-l1"><a class="reference internal" href="dataverse.html">Data Sharing using Harvard Dataverse</a></li>
+<li class="toctree-l1"><a class="reference internal" href="playdoh_intake.html">Data Intake Form</a></li>
 </ul>
 <p aria-level="2" class="caption" role="heading"><span class="caption-text">Computing Infrastructure</span></p>
 <ul class="nav bd-sidenav">
@@ -229,14 +281,19 @@ const thebe_selector_output = ".output, .cell_output"
   
   
   <div class="sidebar-primary-items__end sidebar-primary__section">
+      <div class="sidebar-primary-item">
+<div id="ethical-ad-placement"
+      class="flat"
+      data-ea-publisher="readthedocs"
+      data-ea-type="readthedocs-sidebar"
+      data-ea-manual="true">
+</div></div>
   </div>
-  
-  <div id="rtd-footer-container"></div>
 
 
       </div>
       
-      <main id="main-content" class="bd-main">
+      <main id="main-content" class="bd-main" role="main">
         
         
 
@@ -245,14 +302,14 @@ const thebe_selector_output = ".output, .cell_output"
           <div class="bd-content">
             <div class="bd-article-container">
               
-              <div class="bd-header-article">
+              <div class="bd-header-article d-print-none">
 <div class="header-article-items header-article__inner">
   
     <div class="header-article-items__start">
       
-        <div class="header-article-item"><label class="sidebar-toggle primary-toggle btn btn-sm" for="__primary" title="Toggle primary sidebar" data-bs-placement="bottom" data-bs-toggle="tooltip">
+        <div class="header-article-item"><button class="sidebar-toggle primary-toggle btn btn-sm" title="Toggle primary sidebar" data-bs-placement="bottom" data-bs-toggle="tooltip">
   <span class="fa-solid fa-bars"></span>
-</label></div>
+</button></div>
       
     </div>
   
@@ -361,7 +418,7 @@ const thebe_selector_output = ".output, .cell_output"
 
 
 <button onclick="toggleFullScreen()"
-  class="btn btn-sm btn-fullscreen-button"
+  class="btn btn-sm btn-fullscreen-button pst-navbar-icon"
   title="Fullscreen mode"
   data-bs-placement="bottom" data-bs-toggle="tooltip"
 >
@@ -375,27 +432,19 @@ const thebe_selector_output = ".output, .cell_output"
 
 
 
-<script>
-document.write(`
-  <button class="btn btn-sm navbar-btn theme-switch-button" title="light/dark" aria-label="light/dark" data-bs-placement="bottom" data-bs-toggle="tooltip">
-    <span class="theme-switch nav-link" data-mode="light"><i class="fa-solid fa-sun fa-lg"></i></span>
-    <span class="theme-switch nav-link" data-mode="dark"><i class="fa-solid fa-moon fa-lg"></i></span>
-    <span class="theme-switch nav-link" data-mode="auto"><i class="fa-solid fa-circle-half-stroke fa-lg"></i></span>
-  </button>
-`);
-</script>
+<button class="btn btn-sm nav-link pst-navbar-icon theme-switch-button pst-js-only" aria-label="Color mode" data-bs-title="Color mode"  data-bs-placement="bottom" data-bs-toggle="tooltip">
+  <i class="theme-switch fa-solid fa-sun                fa-lg" data-mode="light" title="Light"></i>
+  <i class="theme-switch fa-solid fa-moon               fa-lg" data-mode="dark"  title="Dark"></i>
+  <i class="theme-switch fa-solid fa-circle-half-stroke fa-lg" data-mode="auto"  title="System Settings"></i>
+</button>
 
 
-<script>
-document.write(`
-  <button class="btn btn-sm navbar-btn search-button search-button__button" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
+<button class="btn btn-sm pst-navbar-icon search-button search-button__button pst-js-only" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
     <i class="fa-solid fa-magnifying-glass fa-lg"></i>
-  </button>
-`);
-</script>
-<label class="sidebar-toggle secondary-toggle btn btn-sm" for="__secondary"title="Toggle secondary sidebar" data-bs-placement="bottom" data-bs-toggle="tooltip">
+</button>
+<button class="sidebar-toggle secondary-toggle btn btn-sm pst-navbar-icon" title="Toggle secondary sidebar" data-bs-placement="bottom" data-bs-toggle="tooltip">
     <span class="fa-solid fa-list"></span>
-</label>
+</button>
 </div></div>
       
     </div>
@@ -415,8 +464,8 @@ document.write(`
                 <h2> Contents </h2>
             </div>
             <nav aria-label="Page">
-                <ul class="visible nav section-nav flex-column">
-<li class="toc-h1 nav-item toc-entry"><a class="reference internal nav-link" href="#">MCBS</a><ul class="visible nav section-nav flex-column">
+                <ul class="pst-show_toc_level nav section-nav flex-column">
+<li class="toc-h1 nav-item toc-entry"><a class="reference internal nav-link" href="#">MCBS</a><ul class="pst-show_toc_level nav section-nav flex-column">
 <li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#intro-to-mcbs">Intro to MCBS</a></li>
 <li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#mcbs-prior-to-2015">MCBS Prior To 2015</a></li>
 <li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#mcbs-2015">MCBS 2015</a><ul class="nav section-nav flex-column">
@@ -445,48 +494,48 @@ document.write(`
               
                 
 <div id="searchbox"></div>
-                <article class="bd-article" role="main">
+                <article class="bd-article">
                   
   <section class="tex2jax_ignore mathjax_ignore" id="mcbs">
-<h1>MCBS<a class="headerlink" href="#mcbs" title="Permalink to this heading">#</a></h1>
+<h1>MCBS<a class="headerlink" href="#mcbs" title="Link to this heading">#</a></h1>
 <div class="admonition warning">
 <p class="admonition-title">Warning</p>
 <p>Please only use MCBS data from 2015 and 2016. Pre-2015 data is not usable at this time.</p>
 </div>
 <section id="intro-to-mcbs">
-<h2>Intro to MCBS<a class="headerlink" href="#intro-to-mcbs" title="Permalink to this heading">#</a></h2>
+<h2>Intro to MCBS<a class="headerlink" href="#intro-to-mcbs" title="Link to this heading">#</a></h2>
 <p>MCBS, or Medicare Current Beneficiary Survey, is a survey of a small subset of Medicare beneficiaries. It contains detailed survey questions about a variety of topics, including health, demographics, income, housing, and more. For complete information about any particular survey, please visit the <a class="reference external" href="https://www.cms.gov/Research-Statistics-Data-and-Systems/Research/MCBS">CMS website</a>. The topics included change each year, so it is important to check the documentation if you are interested in using a certain variable. Each year, the total number of beneficiaries in MCBS is about ~12,000, but this number varies by response rate.</p>
 <p>The survey uses a panel design, where a new panel of beneficiaries is recruited each year and they are kept in the study for four years (unless they are censored from the survey). There will be three other panels in the study at the same time. You can think of it like a high school; every year, a new class of students come in and the class that has completed four years graduates out of the high school. This is similar to MCBS’s design, and participants will be asked questions for four years.</p>
 <p>MCBS uses a survey design, so individuals are not randomly sampled from across all Medicare beneficiaries. Certain regions and demographics are sampled more, and there are survey weights to work with the survey design.</p>
 </section>
 <section id="mcbs-prior-to-2015">
-<h2>MCBS Prior To 2015<a class="headerlink" href="#mcbs-prior-to-2015" title="Permalink to this heading">#</a></h2>
+<h2>MCBS Prior To 2015<a class="headerlink" href="#mcbs-prior-to-2015" title="Link to this heading">#</a></h2>
 <p>Please only use MCBS data from 2015 and 2016. Do not use the data for MCBS prior to 2015. They are the wrong files and do not correspond to the Access to Care files; instead, we suspect they are the Cost and Use files which are not for analysis. No data exists for 2014 because the questionnaires were not administered. However, a new baseline panel was still selected.</p>
 </section>
 <section id="mcbs-2015">
-<h2>MCBS 2015<a class="headerlink" href="#mcbs-2015" title="Permalink to this heading">#</a></h2>
+<h2>MCBS 2015<a class="headerlink" href="#mcbs-2015" title="Link to this heading">#</a></h2>
 <section id="changes-in-2015">
-<h3>Changes in 2015<a class="headerlink" href="#changes-in-2015" title="Permalink to this heading">#</a></h3>
+<h3>Changes in 2015<a class="headerlink" href="#changes-in-2015" title="Link to this heading">#</a></h3>
 <p>This marks the first use of the Survey and Cost Supplement files. Previously, these were called the Access to Care and Cost and Use files, respectively. The survey files can be standalone, or the Cost Supplement files can be considered, but in order to access important demographic information, the survey files are necessary. The beneficiaries the Cost Supplement are a subset of the Survey beneficiaries. In general, each participant will have data for four years in the Survey file and for three years in the Cost Supplement file. In 2015, ghosts were no longer used to give an extra year’s worth of information in the Cost files.</p>
 <p>According to the Methodology documentation: “Beginning in 2015, beneficiaries who became eligible for Medicare Part A or B and enrolled anytime during the sampling year were eligible to be sampled as part of the annual MCBS panel. Prior to 2015, only beneficiaries who became eligible on or before January 1 of the sampling year were eligible to be sampled.”</p>
 <section id="data-collection-timeline-changes">
-<h4>Data Collection Timeline Changes<a class="headerlink" href="#data-collection-timeline-changes" title="Permalink to this heading">#</a></h4>
+<h4>Data Collection Timeline Changes<a class="headerlink" href="#data-collection-timeline-changes" title="Link to this heading">#</a></h4>
 <p>2015’s questionnaire timeline was unique due to the transition between questionnaire types.  According to the Methodology documentation: “the Fall 2014 round was conducted from September 2014 through March 2015; the Winter 2015 and Summer 2015 rounds were combined into a single, longer data collection period that was conducted from March 2015 through August 2015; and the Fall 2015 round was then conducted from August 2015 through early January 2016. Thus, the 2015 MCBS data releases reflect data collected from March 2015 through the first week in January 2016”.</p>
 <p>Below shows an image that explains the timeline for a typical year compared to that of 2015.
 <img width="830" alt="Screen Shot 2022-06-20 at 9 51 58 AM" src="https://user-images.githubusercontent.com/89894104/174616716-8b5fa860-ad53-42de-b4ba-8f13fb9a149d.png"></p>
 </section>
 <section id="sampling-methods">
-<h4>Sampling Methods<a class="headerlink" href="#sampling-methods" title="Permalink to this heading">#</a></h4>
+<h4>Sampling Methods<a class="headerlink" href="#sampling-methods" title="Link to this heading">#</a></h4>
 <p>In 2015, Hispanic beneficiaries living outside of Puerto Rico were intentionally oversampled. Additionally, beneficiaries under age 45 with disabilities and beneficiaries over age 85 were intentionally oversampled in order to better understand their medical needs.</p>
 </section>
 </section>
 <section id="data-location-and-contents">
-<h3>Data Location and Contents<a class="headerlink" href="#data-location-and-contents" title="Permalink to this heading">#</a></h3>
+<h3>Data Location and Contents<a class="headerlink" href="#data-location-and-contents" title="Link to this heading">#</a></h3>
 <p>Data Location and Contents
 The survey files contain information regarding various aspects of the beneficiaries’ lives, including topics such as their housing, demographic information, income, and health status. Prior to 2015, these files were labeled “RIC-X” for the various topics, but now they are labeled with titles that reflect their contents, e.g. “Health Status and Functioning (HFQ)”. The questions about nicotine and alcohol are included within the nicoalco.csv file under the Survey folder in the MCBS directory (located in the ReD lab share under <code class="docutils literal notranslate"><span class="pre">lab_share/data/play-doh/</span></code>). In order to match these patients with their demographic information, use the demo.csv file with variable BASEID.</p>
 <p>In order to learn what each variable represents in these files, please reference the Codebooks folder. For example, to access the code book for the nicotine and alcohol survey, you can navigate to the corresponding codebooks directory within <code class="docutils literal notranslate"><span class="pre">lab_share/data/play-doh/</span></code> to get the codebook. Some variables include the number of drinks per day, if the beneficiary currently smokes, if they ever smoked, etc. The demographic file codebook contains information such as DOB, sex, race, income, state, county, and zipcode.</p>
 <section id="data-tree">
-<h4>Data Tree<a class="headerlink" href="#data-tree" title="Permalink to this heading">#</a></h4>
+<h4>Data Tree<a class="headerlink" href="#data-tree" title="Link to this heading">#</a></h4>
 <p>To access MCBS data, navigate to the MCBS directory within the ReD lab share (under <code class="docutils literal notranslate"><span class="pre">lab_share/data/play-doh/</span></code>). Below, you can see a data tree reflecting the folder structure of the <code class="docutils literal notranslate"><span class="pre">2015</span></code> folder:</p>
 <div class="highlight-default notranslate"><div class="highlight"><pre><span></span>|-- cost_supplement
 |   |-- codebooks
@@ -553,9 +602,9 @@ The survey files contain information regarding various aspects of the beneficiar
 <p>The survey data as well as the weight variables are included. Notice that for continuously enrolled weights, you should use <code class="docutils literal notranslate"><span class="pre">cenwgts.csv</span></code>, for ever enrolled weights you should use <code class="docutils literal notranslate"><span class="pre">evrwgts.csv</span></code>, and for longitudinal weights, use <code class="docutils literal notranslate"><span class="pre">lng3wgts.csv</span></code> and <code class="docutils literal notranslate"><span class="pre">lng4wgts.csv</span></code>. <code class="docutils literal notranslate"><span class="pre">lng2wgts.csv</span></code> does not exist for 2015 because surveys were not released for 2014.</p>
 </section>
 <section id="data-dictionary-for-nicotine-and-alcohol-survey-2015">
-<h4>Data Dictionary for Nicotine and Alcohol Survey 2015<a class="headerlink" href="#data-dictionary-for-nicotine-and-alcohol-survey-2015" title="Permalink to this heading">#</a></h4>
+<h4>Data Dictionary for Nicotine and Alcohol Survey 2015<a class="headerlink" href="#data-dictionary-for-nicotine-and-alcohol-survey-2015" title="Link to this heading">#</a></h4>
 <p>Since the nicotine and alcohol survey is of particular interest, below is a data dictionary with several variable names of potential interest and a corresponding description. To access this file, please navigate to <code class="docutils literal notranslate"><span class="pre">/n/dominici_nsaph_l3/data/mcbs/2015/survey_file/data/csv/nicoalco.csv</span></code>. The dictionary below is based upon the codebook for nicotine and alcohol; for additional variables and their information, please reference the codebook located in <code class="docutils literal notranslate"><span class="pre">/n/dominici_nsaph_l3/data/mcbs/2015/survey_file/codebooks/nicoalco_2015.txt</span></code>.</p>
-<table class="table">
+<div class="pst-scrollable-table-container"><table class="table">
 <thead>
 <tr class="row-odd"><th class="head"><p>Variable Name</p></th>
 <th class="head"><p>Description</p></th>
@@ -589,6 +638,7 @@ The survey files contain information regarding various aspects of the beneficiar
 </tr>
 </tbody>
 </table>
+</div>
 <p>Please note that some of the variables have a high number of inapplicable values denoted ., included SMOKNOW, DIDSMOKE, and DRINKSPD because of their inclusion criteria; you needed to denote that you previously drank/smoked to be included in the question. You can write a script to fill in 0 as a value for some of the inapplicable beneficiaries. For example, you can fill in the number of drinks per day as 0 for people who drink 0 days per month with something similar to the following R script:</p>
 <div class="highlight-default notranslate"><div class="highlight"><pre><span></span>for (ben in 1:nrow(nicoalco_data_2015)){
   if(nicoalco_data_2015[ben,]$DRINKDAY == 0){
@@ -602,7 +652,7 @@ The survey files contain information regarding various aspects of the beneficiar
 </section>
 </section>
 <section class="tex2jax_ignore mathjax_ignore" id="mcbs-2016">
-<h1>MCBS 2016<a class="headerlink" href="#mcbs-2016" title="Permalink to this heading">#</a></h1>
+<h1>MCBS 2016<a class="headerlink" href="#mcbs-2016" title="Link to this heading">#</a></h1>
 <p>MCBS in 2016 is similar to that of 2015. The files are organized in the same way as those in 2015 (please reference the data tree above). However, some of the files included in the survey are different. Please reference the list below to see the different file names. Note that in 2016, there are longitudinal weights for 1 and 3 years prior (<code class="docutils literal notranslate"><span class="pre">lng2wgts.csv</span></code> and <code class="docutils literal notranslate"><span class="pre">lng4wgts.csv</span></code>, respectively), but not for 2 years as there were no surveys in 2014.</p>
 <div class="highlight-default notranslate"><div class="highlight"><pre><span></span>|-- accesscr.csv
 |-- admnutls.csv
@@ -675,7 +725,7 @@ The survey files contain information regarding various aspects of the beneficiar
               
               
               
-                <footer class="prev-next-footer">
+                <footer class="prev-next-footer d-print-none">
                   
 <div class="prev-next-area">
     <a class="left-prev"
@@ -703,15 +753,18 @@ The survey files contain information regarding various aspects of the beneficiar
             
             
               
-                <div class="bd-sidebar-secondary bd-toc"><div class="sidebar-secondary-items sidebar-secondary__inner">
+                <dialog id="pst-secondary-sidebar-modal"></dialog>
+                <div id="pst-secondary-sidebar" class="bd-sidebar-secondary bd-toc"><div class="sidebar-secondary-items sidebar-secondary__inner">
 
-  <div class="sidebar-secondary-item">
-  <div class="page-toc tocsection onthispage">
+
+  <div class="sidebar-secondary-item"><div
+    id="pst-page-navigation-heading-2"
+    class="page-toc tocsection onthispage">
     <i class="fa-solid fa-list"></i> Contents
   </div>
-  <nav class="bd-toc-nav page-toc">
-    <ul class="visible nav section-nav flex-column">
-<li class="toc-h1 nav-item toc-entry"><a class="reference internal nav-link" href="#">MCBS</a><ul class="visible nav section-nav flex-column">
+  <nav id="pst-page-toc-nav" class="page-toc" aria-labelledby="pst-page-navigation-heading-2">
+    <ul class="pst-show_toc_level nav section-nav flex-column">
+<li class="toc-h1 nav-item toc-entry"><a class="reference internal nav-link" href="#">MCBS</a><ul class="pst-show_toc_level nav section-nav flex-column">
 <li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#intro-to-mcbs">Intro to MCBS</a></li>
 <li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#mcbs-prior-to-2015">MCBS Prior To 2015</a></li>
 <li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#mcbs-2015">MCBS 2015</a><ul class="nav section-nav flex-column">
@@ -755,7 +808,7 @@ By NSAPH
 
   <p class="copyright">
     
-      © Copyright 2022.
+      © Copyright 2023.
       <br/>
     
   </p>
@@ -779,8 +832,8 @@ By NSAPH
   </div>
   
   <!-- Scripts loaded after <body> so the DOM is not blocked -->
-  <script src="_static/scripts/bootstrap.js?digest=5b4479735964841361fd"></script>
-<script src="_static/scripts/pydata-sphinx-theme.js?digest=5b4479735964841361fd"></script>
+  <script defer src="_static/scripts/bootstrap.js?digest=55c26ed414f5f8a31ebb"></script>
+<script defer src="_static/scripts/pydata-sphinx-theme.js?digest=55c26ed414f5f8a31ebb"></script>
 
   <footer class="bd-footer">
   </footer>
