@@ -261,7 +261,7 @@ Is the data publicly accessible? → No (it is under a DUA)
 Has the author given permission to share it with the group? → Yes, if granted permission (by request only)
 ```
 
-**Outcome: Share if permission is granted.** The Data Team moves the data from `/import/` into the researcher's project folder. In the intake form, the researcher gives the folder's path under `research_projects/`, confirms that the Data Team has write access to it (so the Data Team can move the data there), and describes how others can request access. The dataset's basic metadata is visible to the group in the Play-Doh catalog, but the folder location is not shown there; it is shared with each person once their permission is granted.
+**Outcome: Share if permission is granted (by request only).** The Data Team moves the data from `/import/` into the researcher's project folder. In the intake form, the researcher gives the folder's path under `research_projects/`, confirms that the Data Team has write access to it (so the Data Team can move the data there), and describes how others can request access. The dataset's basic metadata is visible to the group in the Play-Doh catalog, but the folder location is not shown there; it is shared with each person once their permission is granted.
 ````
 
 ````{admonition} Example 3: A wildfire PM2.5 dataset the author will share with the group, but not on Harvard Dataverse
